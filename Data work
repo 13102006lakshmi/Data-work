@@ -1,0 +1,17 @@
+import pandas as pd
+
+# Collecting data
+data = []
+rows = int(input("Enter number of rows: "))
+
+for i in range(rows):
+    name = input("Enter name: ")
+    age = input("Enter age: ")
+    city = input("Enter city: ")
+    data.append([name, age, city])
+
+# Create table
+df = pd.DataFrame(data, columns=["Name", "Age", "City"])
+
+print("\nData Table:")
+print(df)
